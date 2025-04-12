@@ -1,34 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
- <!-- v4x -->
- <!--project path="packages/apps/ViPER4AndroidFX" name="Gtajisan/packages_apps_ViPER4AndroidFX" remote="github" revision="v4a" />
-      
-<!-- Apps -->
-<project path="packages/apps/GrapheneCam" name="MI439-CLO/android_packages_apps_GrapheneCam" remote="github" revision="topaz" clone-depth="1" />
+   <remote name="github"
+           fetch="https://github.com" />
+
+   <remote name="germanium"
+           fetch="https://gitlab.com/germaniumsculk" />
 
 <!-- Kernel -->
-<project path="kernel/xiaomi/sdm439" name="Porter-union-rom-updates/android_kernel_xiaomi_sdm439-4.19" remote="github" clone-depth="1" revision="udc" />
+<project path="kernel/xiaomi/sdm439" name="Jprimero15/android_kernel_xiaomi_sdm439-4.19" remote="github" clone-depth="1" revision="vic" />
 
 <!-- HALs -->
-<project path="hardware/mithorium-4.19" name="MI439-CLO/android_hardware_mithorium-4.19" remote="github" clone-depth="1" revision="udc-k4.19" />
+<project path="hardware/mithorium-4.19" name="MI439-CLO/android_hardware_mithorium-4.19" remote="github" revision="vic" />
+<project path="hardware/mithorium-4.19/audio-hal" name="Mi-Thorium/android_hardware_qcom_audio_mithorium" remote="github" revision="mithorium/LA.UM.9.6.4.r2-03900-89xx.QSSI13r2.0" />
+<project path="hardware/mithorium-4.19/display-hal" name="MI439-CLO/android_hardware_qcom_display_mithorium" remote="github" revision="vic" />
+<project path="hardware/mithorium-4.19/media-hal" name="Mi-Thorium/android_hardware_qcom_media_mithorium" remote="github" revision="mithorium/LA.UM.9.6.4.r2-03900-89xx.QSSI13r2.0" />
+
+<!-- Dependencies -->
+<project path="hardware/mithorium-4.19/display" name="MI439-CLO/android_vendor_qcom_opensource_display-commonsys-intf" remote="github" revision="vic" />
+<project path="hardware/mithorium-4.19/display-commonsys" name="MI439-CLO/android_vendor_qcom_opensource_display-commonsys" remote="github" revision="vic" />
 
 <!-- GPS -->
 <project path="hardware/qcom-caf/gps-legacy" name="MI439-CLO/android_hardware_qcom_gps" remote="github" revision="uvite-legacy-component" />
    
 <!-- Device -->
-<project path="device/xiaomi/mi439" name="Porter-union-rom-updates/device_xiaomi_mi439" remote="github" revision="pixel/14" />
-<project path="device/qcom/common" name="MI439-CLO/device_qcom_common" remote="github" revision="udc-3" />
-
-<!-- Vendor -->
-<remove-project path="vendor/aosp" />
-<project path="vendor/aosp" name="Gtajisan/vendor_aosp" remote="github" revision="fourteen" />
+<project path="device/xiaomi/mi439" name="Gtajisan/device_xiaomi_mi439" remote="github" revision="Evo/15-qpr2" />
+<project path="device/qcom/common" name="MI439-CLO/device_qcom_common" remote="github" revision="vic-qpr1" />
 
 <!--- Vendor Blobs -->
-<project path="vendor/xiaomi/mi439" name="LOLZKERNEL/proprietary_vendor_xiaomi_mi439-4.19" remote="github" clone-depth="1" revision="udc" />
-<project path="vendor/qcom/common" name="ThankYouMario/proprietary_vendor_qcom_common" remote="github" clone-depth="1" revision="uvite" />
+<project path="vendor/xiaomi/mi439" name="LOLZKERNEL/proprietary_vendor_xiaomi_mi439-4.19" remote="github" clone-depth="1" revision="vic" />
+<project path="vendor/qcom/common" name="LOLZKERNEL/proprietary_vendor_qcom_common" remote="github" clone-depth="1" revision="vauxite-qpr1" />
 
 <!-- Vendor Opensource -->
-<project path="vendor/qcom/opensource/core-utils" name="MI439-CLO/android_vendor_qcom-opensource_core-utils" remote="github" revision="uvite" />
+<project path="vendor/qcom/opensource/core-utils" name="MI439-CLO/android_vendor_qcom-opensource_core-utils" remote="github" revision="vic" />
 
 </manifest>
