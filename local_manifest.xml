@@ -2,7 +2,7 @@
 <manifest>
 
   <!-- Device trees (standalone mi439) -->
-  <project path="device/xiaomi/mi439" name="Gtajisan/android_device_xiaomi_mi439_AOSPA" remote="github" revision="test-1" />
+  <project path="device/xiaomi/mi439" name="Gtajisan/android_device_xiaomi_mi439_AOSPA" remote="github" revision="topaz" />
 
   <!-- Vendor (xiaomi) -->
   <project path="vendor/xiaomi" name="ThankYouMario/proprietary_vendor_xiaomi" remote="github" clone-depth="1" revision="topaz" />
