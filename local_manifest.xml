@@ -16,9 +16,9 @@
   <project path="device/xiaomi/mi439" name="Gtajisan/android_device_xiaomi_mi439_AOSPA" remote="github" revision="test-1" />
 
   <!-- Vendor (xiaomi) -->
-  <project path="vendor/xiaomi" name="ThankYouMario/proprietary_vendor_xiaomi" remote="github" clone-depth="1" revision="uvite" />
+  <project path="vendor/xiaomi" name="ThankYouMario/proprietary_vendor_xiaomi" remote="github" clone-depth="1" revision="topaz" />
 
   <!-- Kernel -->
-  <project path="kernel/msm-4.19" name="AOSPA/android_kernel_xiaomi_sdm439" remote="github" revision="uvite" />
+  <project path="kernel/msm-4.19" name="AOSPA/android_kernel_xiaomi_sdm439" remote="github" revision="topaz" />
 
 </manifest>
