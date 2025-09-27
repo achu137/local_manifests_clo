@@ -22,11 +22,8 @@
   <!-- Credits 0xCAFEBABE -->
   <!-- Credits tavukkdoner -->
   <!-- https://github.com/Mi-Thorium/local_manifests and https://github.com/Mi-Thorium/kernel_manifest/tree/mithorium-4.19 -->
-  <remove-project path="packages/apps/Etar" />
-  <remove-project path="hardware/qcom/wlan" />
-  
+  <remove-project path="hardware/qcom/wlan" /> 
   <project path="hardware/qcom/wlan" name="android_hardware_qcom_wlan" groups="qcom,qcom_wlan,pdk-qcom" remote="tavukkdoner" revision="lineage-23.0"/>
-  
   <remove-project path="system/memory/lmkd" />
   <project path="system/memory/lmkd" name="lmkd16" groups="pdk" remote="tavukkdoner" revision="16" />
   
