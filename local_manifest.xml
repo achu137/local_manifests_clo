@@ -66,7 +66,8 @@
              name="Clang"
              remote="zyc"
              revision="main" />
-
+    <remove-project name="bootable/recovery" />
+    
 
 </manifest>
 
