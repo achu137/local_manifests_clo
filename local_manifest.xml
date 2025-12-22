@@ -67,11 +67,6 @@
              remote="zyc"
              revision="main" />
 
-    <!-- Recovery -->
-    <project path="bootable/recovery"
-             name="android_bootable_recovery"
-             remote="ximi"
-             revision="afterlife-16" />
 
 </manifest>
 
