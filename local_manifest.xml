@@ -1,29 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-<!-- Apps -->
-<project path="packages/apps/GrapheneCam" name="MI439-CLO/android_packages_apps_GrapheneCam" remote="github" revision="topaz" clone-depth="1" />
+    <!-- Remote definitions -->
+    <remote name="gtajisan" fetch="https://github.com/Gtajisan/" />
+    <remote name="lineage" fetch="https://github.com/LineageOS/" />
+    <remote name="zyc" fetch="https://github.com/ZyCromerZ/" />
+    <remote name="ximi" fetch="https://github.com/ximi-daisy-test/" />
 
-<!-- Kernel -->
-<project path="kernel/xiaomi/sdm439" name="Jprimero15/android_kernel_xiaomi_sdm439-4.19" remote="github" clone-depth="1" revision="udc" />
+    <!-- Device tree -->
+    <project path="device/xiaomi/daisy"
+             name="android_device_xiaomi_daisy"
+             remote="gtajisan"
+             revision="afterlife-16" />
 
-<!-- HALs -->
-<project path="hardware/mithorium-4.19" name="MI439-CLO/android_hardware_mithorium-4.19" remote="github" clone-depth="1" revision="udc-k4.19" />
+    <project path="device/xiaomi/msm8953-common"
+             name="android_device_xiaomi_msm8953-common"
+             remote="gtajisan"
+             revision="afterlife-16" />
 
-<!-- GPS -->
-<project path="hardware/qcom-caf/gps-legacy" name="MI439-CLO/android_hardware_qcom_gps" remote="github" revision="uvite-legacy-component" />
-   
-<!-- Device -->
-<project path="device/xiaomi/mi439" name="Gtajisan/device_xiaomi_mi439" remote="github" revision="Afterlife" />
+    <!-- Vendor tree -->
+    <project path="vendor/xiaomi/daisy"
+             name="proprietary_vendor_xiaomi_daisy"
+             remote="gtajisan"
+             revision="afterlife-16" />
 
-<project path="device/qcom/common" name="MI439-CLO/device_qcom_common" remote="github" revision="udc-2" />
+    <project path="vendor/xiaomi/msm8953-common"
+             name="proprietary_vendor_xiaomi_msm8953-common"
+             remote="gtajisan"
+             revision="afterlife-16" />
 
-<!--- Vendor Blobs -->
-<project path="vendor/xiaomi/mi439" name="LOLZKERNEL/proprietary_vendor_xiaomi_mi439-4.19" remote="github" clone-depth="1" revision="udc" />
+    <!-- Kernel -->
+    <project path="kernel/xiaomi/msm8953"
+             name="android_kernel_xiaomi_msm8953"
+             remote="gtajisan"
+             revision="lineage-23.0-bpf-test" />
 
-<project path="vendor/qcom/common" name="ThankYouMario/proprietary_vendor_qcom_common" remote="github" clone-depth="1" revision="uvite" />
+    <!-- Hardware Xiaomi -->
+    <project path="hardware/xiaomi"
+             name="android_hardware_xiaomi"
+             remote="lineage"
+             revision="lineage-23.0" />
 
-<!-- Vendor Opensource -->
-<project path="vendor/qcom/opensource/core-utils" name="MI439-CLO/android_vendor_qcom-opensource_core-utils" remote="github" revision="uvite" />
+    <!-- Sony timekeep -->
+    <project path="hardware/sony/timekeep"
+             name="android_hardware_sony_timekeep"
+             remote="lineage"
+             revision="lineage-22.2" />
+
+    <!-- ANT+ -->
+    <project path="external/ant-wireless/ant_client"
+             name="android_external_ant-wireless_ant_client"
+             remote="lineage" />
+
+    <project path="external/ant-wireless/ant_native"
+             name="android_external_ant-wireless_ant_native"
+             remote="lineage" />
+
+    <project path="external/ant-wireless/ant_service"
+             name="android_external_ant-wireless_ant_service"
+             remote="gtajisan"
+             revision="afterlife-16" />
+
+    <!-- Clang -->
+    <project path="prebuilts/clang/host/linux-x86/zyc-22"
+             name="Clang"
+             remote="zyc"
+             revision="main" />
+
+    <!-- Recovery -->
+    <project path="bootable/recovery"
+             name="android_bootable_recovery"
+             remote="ximi"
+             revision="afterlife-16" />
 
 </manifest>
+
