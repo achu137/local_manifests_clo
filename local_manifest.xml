@@ -41,33 +41,5 @@
              remote="lineage"
              revision="lineage-23.0" />
 
-    <!-- Sony timekeep -->
-    <project path="hardware/sony/timekeep"
-             name="android_hardware_sony_timekeep"
-             remote="lineage"
-             revision="lineage-22.2" />
-
-    <!-- ANT+ -->
-    <project path="external/ant-wireless/ant_client"
-             name="android_external_ant-wireless_ant_client"
-             remote="lineage" />
-
-    <project path="external/ant-wireless/ant_native"
-             name="android_external_ant-wireless_ant_native"
-             remote="lineage" />
-
-    <project path="external/ant-wireless/ant_service"
-             name="android_external_ant-wireless_ant_service"
-             remote="gtajisan"
-             revision="afterlife-16" />
-
-    <!-- Clang -->
-    <project path="prebuilts/clang/host/linux-x86/zyc-22"
-             name="Clang"
-             remote="zyc"
-             revision="main" />
-    <remove-project name="bootable/recovery" />
-    
-
 </manifest>
 
