@@ -6,12 +6,13 @@
     <remote name="lineage" fetch="https://github.com/LineageOS/" />
     <remote name="zyc" fetch="https://github.com/ZyCromerZ/" />
     <remote name="ximi" fetch="https://github.com/ximi-daisy-test/" />
-
+    <remote name="xiaomi-msm8953-devs" fetch="https://github.com/xiaomi-msm8953-devs" />
+    
     <!-- Device tree -->
     <project path="device/xiaomi/daisy"
              name="android_device_xiaomi_daisy"
              remote="gtajisan"
-             revision="afterlife-16" />
+             revision="test" />
 
     <project path="device/xiaomi/msm8953-common"
              name="android_device_xiaomi_msm8953-common"
@@ -21,13 +22,13 @@
     <!-- Vendor tree -->
     <project path="vendor/xiaomi/daisy"
              name="proprietary_vendor_xiaomi_daisy"
-             remote="gtajisan"
-             revision="afterlife-16" />
+             remote="xiaomi-msm8953-devs"
+             revision="lineage-22.2" />
 
     <project path="vendor/xiaomi/msm8953-common"
              name="proprietary_vendor_xiaomi_msm8953-common"
-             remote="gtajisan"
-             revision="afterlife-16" />
+             remote="xiaomi-msm8953-devs"
+             revision="lineage-22.2" />
 
     <!-- Kernel -->
     <project path="kernel/xiaomi/msm8953"
