@@ -38,10 +38,11 @@
 
     <!-- Fingerprint opensource interfaces -->
      <project
-           path="vendor/fingerprint/opensource/interfaces"
-           name="android_vendor_fingerprint_opensource_interfaces"
-           remote="xiaomi-msm8953-devs"
-           revision="lineage-22.2" />
+    path="vendor/fingerprint/opensource/interfaces"
+    name="android_vendor_fingerprint_opensource_interfaces"
+    remote="xiaomi-msm8953-devs"
+    revision="lineage-21.0" />
+
 
 
 </manifest>
