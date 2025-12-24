@@ -36,11 +36,13 @@
              remote="gtajisan"
              revision="lineage-23.0-bpf-test" />
 
-    <!-- Hardware Xiaomi -->
-    <project path="hardware/xiaomi"
-             name="android_hardware_xiaomi"
-             remote="lineage"
-             revision="lineage-23.0" />
+    <!-- Fingerprint opensource interfaces -->
+     <project
+           path="vendor/fingerprint/opensource/interfaces"
+           name="android_vendor_fingerprint_opensource_interfaces"
+           remote="xiaomi-msm8953-devs"
+           revision="lineage-22.2" />
+
 
 </manifest>
 
