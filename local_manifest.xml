@@ -35,7 +35,15 @@
              remote="gtajisan"
              revision="lineage-23.0-bpf-test" />
 
+    <!-- Additional hardware repositories -->
+    <project path="hardware/xiaomi"
+             name="android_hardware_xiaomi"
+             remote="lineage"
+             revision="lineage-23.0" />
 
+    <project path="hardware/sony/timekeep"
+             name="android_hardware_sony_timekeep"
+             remote="lineage"
+             revision="lineage-22.2" />
 
 </manifest>
-
