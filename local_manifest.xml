@@ -35,11 +35,7 @@
              remote="gtajisan"
              revision="lineage-23.0-bpf-test" />
 
-    <!-- Hardware Xiaomi -->
-    <project path="hardware/xiaomi"
-             name="android_hardware_xiaomi"
-             remote="lineage"
-             revision="lineage-23.0" />
+
 
 </manifest>
 
