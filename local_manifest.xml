@@ -46,12 +46,6 @@
              remote="lineage"
              revision="lineage-22.2" />
 
-    <!-- ZyCromerZ Clang toolchain -->
-    <project path="prebuilts/clang/host/linux-x86/clang-zyc"
-            name="Clang"
-            remote="zyc"
-            revision="22.0.0git-20250907"
-            clone-depth="1" />
     
-
+    
 </manifest>
