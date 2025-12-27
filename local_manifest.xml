@@ -32,7 +32,7 @@
     <!-- Kernel -->
     <project path="kernel/xiaomi/msm8953"
              name="android_kernel_xiaomi_msm8953"
-             remote="gtajisan"
+             remote="ximi"
              revision="lineage-23.0-bpf-test" />
 
     <!-- Additional hardware repositories -->
