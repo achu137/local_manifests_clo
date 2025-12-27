@@ -15,8 +15,8 @@
 
     <project path="device/xiaomi/msm8953-common"
              name="android_device_xiaomi_msm8953-common"
-             remote="gtajisan"
-             revision="afterlife-16" />
+             remote="ximi"
+             revision="16" />
 
     <!-- Vendor tree -->
     <project path="vendor/xiaomi/daisy"
