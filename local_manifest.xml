@@ -46,6 +46,27 @@
              remote="lineage"
              revision="lineage-22.2" />
 
-    
-    
+    <!-- WiFi fix repositories -->
+
+    <!-- QCOM CAF WLAN (for legacy WiFi fix) -->
+    <project path="hardware/qcom-caf/wlan"
+             name="android_hardware_qcom_wlan"
+             remote="lineage"
+             revision="lineage-22.2-caf" />
+    <!-- revert 640d7bc56efbf97d2d8105a2a3202a0c2a4cbe80 (note from rennzalt) -->
+
+    <!-- QCOM WLAN (AOSP/LOS 23) -->
+    <project path="hardware/qcom/wlan"
+             name="android_hardware_qcom_wlan"
+             remote="lineage"
+             revision="lineage-23.0" />
+
+    <!-- QCOM CAF common -->
+    <project path="hardware/qcom-caf/common"
+             name="android_hardware_qcom-caf_common"
+             remote="lineage"
+             revision="lineage-23.0" />
+    <!-- revert b5edacbb0a9edb23c32b1d55935425afea13bcab (note from rennzalt) -->
+
 </manifest>
+
