@@ -46,31 +46,26 @@
              remote="lineage"
              revision="lineage-22.2" />
 
-    <!-- WiFi fix repositories -->
-    <remove path="hardware/qcom/wlan" />
-    <remove path="hardware/qcom-caf/common" />
-    <remove path="hardware/qcom-caf/wlan" />
+    <!-- WiFi fix: remove old paths first -->
+<remove path="hardware/qcom/wlan" />
+<remove path="hardware/qcom-caf/common" />
+<remove path="hardware/qcom-caf/wlan" />
 
-    
-    <!-- QCOM CAF WLAN (for legacy WiFi fix) -->
-    <project path="hardware/qcom-caf/wlan"
-             name="android_hardware_qcom_wlan"
-             remote="ximi"
-             revision="lineage-23.0-tweaked" />
-    <!-- revert 640d7bc56efbf97d2d8105a2a3202a0c2a4cbe80 (note from rennzalt) -->
+<!-- Add your own replacements -->
+<project path="hardware/qcom-caf/wlan"
+         name="android_hardware_qcom_wlan"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
 
-    <!-- QCOM WLAN (AOSP/LOS 23) -->
-    <project path="hardware/qcom/wlan"
-             name="android_hardware_qcom_wlan"
-             remote="ximi"
-             revision="lineage-23.0-tweaked" />
+<project path="hardware/qcom/wlan"
+         name="android_hardware_qcom_wlan"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
 
-    <!-- QCOM CAF common -->
-    <project path="hardware/qcom-caf/common"
-             name="android_hardware_qcom-caf_common"
-             remote="ximi"
-             revision="lineage-23.0-tweaked" />
-    <!-- revert b5edacbb0a9edb23c32b1d55935425afea13bcab (note from rennzalt) -->
+<project path="hardware/qcom-caf/common"
+         name="android_hardware_qcom-caf_common"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
 
 </manifest>
 
