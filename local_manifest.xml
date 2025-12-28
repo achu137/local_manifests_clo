@@ -49,6 +49,7 @@
     <!-- WiFi fix repositories -->
     <remove path="hardware/qcom/wlan" />
     <remove path="hardware/qcom-caf/common" />
+    <remove path="hardware/qcom-caf/wlan" />
 
     
     <!-- QCOM CAF WLAN (for legacy WiFi fix) -->
