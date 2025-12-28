@@ -47,9 +47,9 @@
              revision="lineage-22.2" />
 
     <!-- WiFi fix: remove old paths first -->
-<remove path="hardware/qcom/wlan" />
-<remove path="hardware/qcom-caf/common" />
-<remove path="hardware/qcom-caf/wlan" />
+<remove-project path="hardware/qcom/wlan" />
+<remove-project path="hardware/qcom-caf/common" />
+<remove-project path="hardware/qcom-caf/wlan" />
 
 <!-- Add your own replacements -->
 <project path="hardware/qcom-caf/wlan"
