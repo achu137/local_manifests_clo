@@ -47,7 +47,10 @@
              revision="lineage-22.2" />
 
     <!-- WiFi fix repositories -->
+    <remove path="hardware/qcom/wlan" />
+    <remove path="hardware/qcom-caf/common" />
 
+    
     <!-- QCOM CAF WLAN (for legacy WiFi fix) -->
     <project path="hardware/qcom-caf/wlan"
              name="android_hardware_qcom_wlan"
