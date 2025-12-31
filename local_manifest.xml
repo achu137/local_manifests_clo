@@ -45,11 +45,7 @@
              name="android_hardware_sony_timekeep"
              remote="lineage"
              revision="lineage-22.2" />
-    
-    <!-- ANT+ fix: remove old paths first -->
-    <remove-project path="external/ant-wireless/ant_client" />
-    <remove-project path="external/ant-wireless/ant_native" />
-    <remove-project path="external/ant-wireless/ant_service" />
+   
    
     <!-- ANT+ support -->
     <project path="external/ant-wireless/ant_client"
