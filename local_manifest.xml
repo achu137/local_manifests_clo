@@ -46,21 +46,25 @@
              remote="lineage"
              revision="lineage-22.2" />
    
-   
-    <!-- ANT+ support -->
-    <project path="external/ant-wireless/ant_client"
-             name="android_external_ant-wireless_ant_client"
-             remote="lineage"
-             revision="lineage-22.2" />
+    <!-- WiFi fix: remove old paths first -->
+<remove-project path="hardware/qcom/wlan" />
+<remove-project path="hardware/qcom-caf/common" />
+<remove-project path="hardware/qcom-caf/wlan" />
 
-    <project path="external/ant-wireless/ant_native"
-             name="android_external_ant-wireless_ant_native"
-             remote="lineage"
-             revision="lineage-22.2" />
+<!-- Add your own replacements -->
+<project path="hardware/qcom-caf/wlan"
+         name="android_hardware_qcom_wlan"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
 
-    <project path="external/ant-wireless/ant_service"
-             name="android_external_ant-wireless_ant_service"
-             remote="lineage"
-             revision="lineage-22.2" />
+<project path="hardware/qcom/wlan"
+         name="android_hardware_qcom_wlan"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
+
+<project path="hardware/qcom-caf/common"
+         name="android_hardware_qcom-caf_common"
+         remote="ximi"
+         revision="lineage-23.0-tweaked" />
 
 </manifest>
