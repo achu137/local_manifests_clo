@@ -54,17 +54,17 @@
 <!-- Add your own replacements -->
 <project path="hardware/qcom-caf/wlan"
          name="android_hardware_qcom_wlan"
-         remote="ximi"
-         revision="lineage-22.2-caf" />
+         remote="lineage"
+         revision="lineage-23.0" />
 
 <project path="hardware/qcom/wlan"
          name="android_hardware_qcom_wlan"
-         remote="ximi"
+         remote="lineage"
          revision="lineage-23.0" />
 
 <project path="hardware/qcom-caf/common"
          name="android_hardware_qcom-caf_common"
-         remote="ximi"
+         remote="lineage"
          revision="lineage-23.0" />
 
 </manifest>
