@@ -6,6 +6,7 @@
     <remote name="lineage" fetch="https://github.com/LineageOS/" />
     <remote name="zyc" fetch="https://github.com/ZyCromerZ/" />
     <remote name="ximi" fetch="https://github.com/ximi-daisy-test/" />
+    <remote name="AfterlifeOS" fetch="https://github.com/AfterlifeOS/" />
 
     <!-- Device tree -->
     <project path="device/xiaomi/daisy"
@@ -54,7 +55,7 @@
 <!-- Add your own replacements -->
 <project path="hardware/qcom-caf/wlan"
          name="hardware_qcom_wlan"
-         remote="lineage"
+         remote="gtajisan"
          revision="lineage-22.2-caf" />
 
 <project path="hardware/qcom/wlan"
@@ -64,8 +65,8 @@
 
 <project path="hardware/qcom-caf/common"
          name="hardware_qcom-caf_common"
-         remote="lineage"
-         revision="lineage-22.2-caf" />
+         remote="AfterlifeOS"
+         revision="16" />
 
 
 </manifest>
