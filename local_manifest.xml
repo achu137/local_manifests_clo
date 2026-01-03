@@ -65,7 +65,7 @@
 
 <project path="hardware/qcom-caf/common"
          name="hardware_qcom-caf_common"
-         remote="AfterlifeOS"
+         remote="gtajisan"
          revision="16" />
 
 
