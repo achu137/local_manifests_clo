@@ -50,7 +50,7 @@
         <!-- WiFi fix: remove old paths first -->
 <remove-project path="hardware/qcom/wlan" />
 <remove-project path="hardware/qcom-caf/wlan" />
-<remove-project path="vendor/afterlife-priv/keys" />
+
 
 <!-- Add your own replacements -->
 <project path="hardware/qcom-caf/wlan"
