@@ -64,7 +64,7 @@
 
 <project
     path="vendor/afterlife-priv/keys"
-    name="Gtajisan/AfterlifeOS-signing-keys"
+    name="Afterlife-build-signed-script"
     remote="gtajisan"
     revision="master" />
     
