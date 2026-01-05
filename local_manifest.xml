@@ -62,7 +62,12 @@
          remote="gtajisan"
          revision="16" />
 
-
+<project
+    path="vendor/afterlife-priv/keys"
+    name="Gtajisan/AfterlifeOS-signing-keys"
+    remote="gtajisan"
+    revision="master" />
+    
 
 </manifest>
 
