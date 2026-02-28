@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- Device Tree -->
+    <project name="Gtajisan/android_device_xiaomi_daisy"
+             path="device/xiaomi/daisy"
+             remote="github"
+             revision="afl"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_device_xiaomi_msm8953-common"
+             path="device/xiaomi/msm8953-common"
+             remote="github"
+             revision="16.2"
+             clone-depth="1" />
+
+    <!-- Vendor -->
+    <project name="ximi-daisy-test/proprietary_vendor_xiaomi_msm8953-common"
+             path="vendor/xiaomi/msm8953-common"
+             remote="github"
+             revision="16.2"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/proprietary_vendor_xiaomi_daisy"
+             path="vendor/xiaomi/daisy"
+             remote="github"
+             revision="16"
+             clone-depth="1" />
+
+    <!-- Hardware -->
+    <project name="LineageOS/android_hardware_xiaomi"
+             path="hardware/xiaomi"
+             remote="github"
+             revision="lineage-23.2"
+             clone-depth="1" />
+
+    <project name="LineageOS/android_hardware_sony_timekeep"
+             path="hardware/sony/timekeep"
+             remote="github"
+             revision="lineage-23.2"
+             clone-depth="1" />
+
+    <!-- Kernel -->
+    <project name="ximi-daisy-test/android_kernel_xiaomi_msm8953"
+             path="kernel/xiaomi/msm8953"
+             remote="github"
+             revision="lineage-23.2-no-bpf"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_kernel_configs"
+             path="kernel/configs"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <!-- Build Replacements -->
+    <project name="ximi-daisy-test/android_build"
+             path="build/make"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_hardware_interfaces"
+             path="hardware/interfaces"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_hardware_qcom_wlan"
+             path="hardware/qcom/wlan"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_hardware_qcom_wlan"
+             path="hardware/qcom-caf/wlan"
+             remote="github"
+             revision="lineage-23.2-caf-tweaked"
+             clone-depth="1" />
+
+    <project name="ximi-daisy-test/android_hardware_qcom-caf_common"
+             path="hardware/qcom-caf/common"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <!-- CAF MSM8996 -->
+    <project name="LineageOS/android_hardware_qcom_media"
+             path="hardware/qcom-caf/msm8996/media"
+             remote="github"
+             revision="lineage-22.2-caf-msm8996"
+             clone-depth="1" />
+
+    <project name="LineageOS/android_hardware_qcom_display"
+             path="hardware/qcom-caf/msm8996/display"
+             remote="github"
+             revision="lineage-22.2-caf-msm8996"
+             clone-depth="1" />
+
+    <project name="LineageOS/android_hardware_qcom_audio"
+             path="hardware/qcom-caf/msm8996/audio"
+             remote="github"
+             revision="lineage-22.2-caf-msm8996"
+             clone-depth="1" />
+
+    <!-- Vendor Lineage -->
+    <project name="ximi-daisy-test/android_vendor_lineage"
+             path="vendor/lineage"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <!-- Recovery -->
+    <project name="ximi-daisy-test/android_bootable_recovery"
+             path="bootable/recovery"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <!-- Connectivity -->
+    <project name="ximi-daisy-test/android_packages_modules_Connectivity"
+             path="packages/modules/Connectivity"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+    <!-- BPF -->
+    <project name="ximi-daisy-test/android_system_bpf"
+             path="system/bpf"
+             remote="github"
+             revision="lineage-23.2-tweaked"
+             clone-depth="1" />
+
+</manifest>
