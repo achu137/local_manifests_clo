@@ -29,10 +29,6 @@
              revision="lunaris"
              clone-depth="1" />
 
- <!-- Afterlife Private Keys -->
-    <project name="Gtajisan/Afterlife-build-signed-script"
-             path="vendor/afterlife-priv/keys"
-             remote="github"
-             revision="master" />
+
     
 </manifest>
