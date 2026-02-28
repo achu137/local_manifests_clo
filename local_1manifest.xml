@@ -131,10 +131,6 @@
              revision="lineage-23.2-tweaked"
              clone-depth="1" />
 
-  <!-- Afterlife Private Keys -->
-    <project name="Gtajisan/Afterlife-build-signed-script"
-             path="vendor/afterlife-priv/keys"
-             remote="github"
-             revision="master" />
+  
     
 </manifest>
